@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-16T09:02:37.974Z",
+ "checkedAt": "2026-12-16T19:30:56.572Z",
  "found": 2029,
- "queries": 498,
+ "queries": 10,
  "items": {
   "wix-stores-request-store-locator-feature": [
    "v",
@@ -14814,7 +14814,7 @@
    "at": "2026-10-21"
   }
  ],
- "unreadable": 21,
+ "unreadable": 10,
  "planned": [
   {
    "t": "Mobile reports: Interactive tables and charts together",
@@ -14867,7 +14867,7 @@
    "p": "Marketing"
   }
  ],
- "crawled": 402,
+ "crawled": 0,
  "lastChecked": {
   "wix-headless-request-allowing-collaborators-to-migrate-sites-to-wix-headless": "2026-12-14",
   "wix-stores-request-store-locator-feature": "2026-12-15",
@@ -16910,6 +16910,6 @@
   "wix-stores-request-creating-multiple-product-and-category-pages-in-the-wix-harmony-editor": "2026-12-14",
   "cms-request-changing-field-types-in-studio-two-and-wix-harmony-sites": "2026-12-16"
  },
- "backedOff": false,
+ "backedOff": true,
  "lastCrawl": "2026-12-16"
 }
