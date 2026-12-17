@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-16T19:30:56.572Z",
- "found": 2029,
+ "checkedAt": "2026-12-17T10:06:03.686Z",
+ "found": 1920,
  "queries": 10,
  "items": {
   "wix-stores-request-store-locator-feature": [
@@ -14394,6 +14394,13 @@
  },
  "changes": [
   {
+   "id": "",
+   "t": "Inventory history log: See every change to your stock",
+   "from": null,
+   "to": "p",
+   "at": "2026-12-17"
+  },
+  {
    "id": "cms-request-changing-field-types-in-studio-two-and-wix-harmony-sites",
    "t": "Changing Field Types in Studio Two and Wix Harmony Sites",
    "from": null,
@@ -14805,13 +14812,6 @@
    "from": null,
    "to": "v",
    "at": "2026-10-21"
-  },
-  {
-   "id": "request-automatic-privacy-policy-generator",
-   "t": "Automatic Privacy Policy Generator",
-   "from": null,
-   "to": "v",
-   "at": "2026-10-21"
   }
  ],
  "unreadable": 10,
@@ -14862,9 +14862,9 @@
    "p": "Wix Events"
   },
   {
-   "t": "Wix Studio: SEO meta data importing",
-   "eta": "Q2 2027",
-   "p": "Marketing"
+   "t": "Inventory history log: See every change to your stock",
+   "eta": "Q4 2027",
+   "p": "Roadmap"
   }
  ],
  "crawled": 0,
