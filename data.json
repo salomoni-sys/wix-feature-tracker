@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-17T22:26:31.618Z",
- "found": 2031,
- "queries": 496,
+ "checkedAt": "2026-12-18T13:00:32.032Z",
+ "found": 1437,
+ "queries": 12,
  "items": {
   "wix-stores-request-store-locator-feature": [
    "v",
@@ -14395,6 +14395,13 @@
  "changes": [
   {
    "id": "",
+   "t": "Inventory history log: See every change to your stock",
+   "from": null,
+   "to": "p",
+   "at": "2026-12-18"
+  },
+  {
+   "id": "",
    "t": "Wix Studio: SEO meta data importing",
    "from": null,
    "to": "p",
@@ -14805,16 +14812,9 @@
    "from": null,
    "to": "v",
    "at": "2026-10-21"
-  },
-  {
-   "id": "wix-blocks-request-adding-help-articles-to-your-app",
-   "t": "Adding Help Articles to Your App",
-   "from": null,
-   "to": "v",
-   "at": "2026-10-21"
   }
  ],
- "unreadable": 19,
+ "unreadable": 12,
  "planned": [
   {
    "t": "Mobile reports: Interactive tables and charts together",
@@ -14862,9 +14862,9 @@
    "p": "Wix Events"
   },
   {
-   "t": "Wix Studio: SEO meta data importing",
-   "eta": "Q2 2027",
-   "p": "Marketing"
+   "t": "Inventory history log: See every change to your stock",
+   "eta": "Q4 2027",
+   "p": "Roadmap"
   }
  ],
  "crawled": 0,
@@ -16910,6 +16910,6 @@
   "wix-stores-request-creating-multiple-product-and-category-pages-in-the-wix-harmony-editor": "2026-12-14",
   "cms-request-changing-field-types-in-studio-two-and-wix-harmony-sites": "2026-12-16"
  },
- "backedOff": false,
+ "backedOff": true,
  "lastCrawl": "2026-12-16"
 }
