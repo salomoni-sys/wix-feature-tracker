@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-30T23:57:32.234Z",
+ "checkedAt": "2026-12-31T17:21:24.822Z",
  "found": 2033,
- "queries": 500,
+ "queries": 10,
  "items": {
   "wix-stores-request-store-locator-feature": [
    "v",
@@ -14399,9 +14399,25 @@
    "2026-12-24",
    "Announced on Wix’s New releases page.",
    "rel"
+  ],
+  "wix-harmony-editor-adding-an-add-to-favorites-on-google-button": [
+   "r",
+   "Releases",
+   "Help visitors come back to your site with Google Favorites",
+   "",
+   "2026-12-28",
+   "Announced on Wix’s New releases page.",
+   "rel"
   ]
  },
  "changes": [
+  {
+   "id": "wix-harmony-editor-adding-an-add-to-favorites-on-google-button",
+   "t": "Help visitors come back to your site with Google Favorites",
+   "from": null,
+   "to": "r",
+   "at": "2026-12-31"
+  },
   {
    "id": "wix-online-programs-request-offering-free-sections-or-steps-in-paid-programs",
    "t": "Offering Free Sections or Steps in Paid Programs",
@@ -14814,16 +14830,9 @@
    "from": null,
    "to": "r",
    "at": "2026-10-26"
-  },
-  {
-   "id": "wix-forms-using-the-submissions-board-to-visualize-form-responses",
-   "t": "Submissions Board",
-   "from": null,
-   "to": "r",
-   "at": "2026-10-26"
   }
  ],
- "unreadable": 23,
+ "unreadable": 10,
  "planned": [
   {
    "t": "App builder: Wix-hosted, AI‑assisted dev with GitHub and live previews",
@@ -16919,6 +16928,6 @@
   "wix-stores-request-creating-multiple-product-and-category-pages-in-the-wix-harmony-editor": "2026-12-29",
   "cms-request-changing-field-types-in-studio-two-and-wix-harmony-sites": "2026-12-30"
  },
- "backedOff": false,
+ "backedOff": true,
  "lastCrawl": "2026-12-30"
 }
